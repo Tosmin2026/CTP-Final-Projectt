@@ -1,0 +1,531 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Georgia, serif;
+    background: #090019;
+    color: white;
+}
+
+
+#intro {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background: black;
+    z-index: 9999;
+    overflow: hidden;
+}
+
+.laser {
+    position: absolute;
+    top: 50%;
+    left: -100%;
+    width: 100%;
+    height: 5px;
+    background: #39ff14;
+    box-shadow:
+        0 0 10px #39ff14,
+        0 0 30px #39ff14,
+        0 0 60px #39ff14;
+    animation: laserMove 1.5s forwards;
+}
+
+.star {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(0);
+    color: gold;
+    font-size: 120px;
+    text-shadow:
+        0 0 10px gold,
+        0 0 30px gold,
+        0 0 60px orange;
+    animation: starBoom 1.5s 1.2s forwards;
+}
+
+@keyframes laserMove {
+
+    0% {
+        left: -100%;
+    }
+
+    100% {
+        left: 100%;
+    }
+}
+
+@keyframes starBoom {
+
+    0% {
+        transform: translate(-50%, -50%) scale(0);
+        opacity: 0;
+    }
+
+    50% {
+        transform: translate(-50%, -50%) scale(2);
+        opacity: 1;
+    }
+
+    100% {
+        transform: translate(-50%, -50%) scale(0);
+        opacity: 0;
+    }
+
+
+.navbar {
+    background: rgba(20, 0, 50, 0.95);
+    border-bottom: 1px solid #9c27ff;
+}
+}
+
+.navbar-brand {
+    font-size: 28px;
+    font-weight: bold;
+    color: gold !important;
+}
+
+.nav-link {
+    color: white !important;
+    margin: 0 10px;
+}
+
+.nav-link:hover {
+    color: #ffdd00 !important;
+}
+
+.theme-button {
+    border: 1px solid #ffcc00;
+    background: transparent;
+    color: white;
+    border-radius: 20px;
+    padding: 5px 12px;
+}
+
+
+.hero {
+    min-height: 100vh;
+    padding-top: 130px;
+    padding-bottom: 70px;
+
+    background:
+        radial-gradient(circle at center, #53148f, #17002c 50%, #050009);
+}
+
+.hero-text {
+    padding: 30px;
+}
+
+.small-title {
+    color: #ffd700;
+    font-size: 18px;
+}
+
+.hero h1 {
+    font-size: 75px;
+    font-weight: bold;
+    color: #ffd700;
+    text-shadow:
+        0 0 10px #ff8c00,
+        0 0 25px #ff1493;
+}
+
+.hero h2 {
+    font-size: 40px;
+    color: white;
+}
+
+.hero p {
+    font-size: 20px;
+    line-height: 1.7;
+}
+
+.main-button {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 16px 35px;
+    border-radius: 40px;
+    background: #ff1493;
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+    box-shadow: 0 0 25px #ff1493;
+}
+
+.main-button:hover {
+    background: #ff4fb3;
+    color: white;
+}
+.hero-wheel {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.big-wheel {
+    width: 430px;
+    height: 430px;
+    border-radius: 50%;
+
+    background: conic-gradient(
+        #ff1493 0deg 60deg,
+        #7b00ff 60deg 120deg,
+        #00aaff 120deg 180deg,
+        #00c853 180deg 240deg,
+        #ff9800 240deg 300deg,
+        #ff1744 300deg 360deg
+    );
+
+    border: 15px solid gold;
+
+    box-shadow:
+        0 0 15px gold,
+        0 0 40px #ff1493,
+        0 0 70px #7b00ff;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.wheel-center {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    background: #ffb300;
+    border: 7px solid white;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 40px;
+
+    box-shadow: 0 0 20px gold;
+}
+
+.section {
+    padding: 90px 0;
+}
+
+.section-title {
+    text-align: center;
+    color: gold;
+    font-size: 45px;
+    margin-bottom: 60px;
+}
+.info-card {
+    text-align: center;
+    background: rgba(65, 10, 100, 0.7);
+    border: 1px solid #a500ff;
+    border-radius: 20px;
+    padding: 35px;
+    margin-bottom: 20px;
+    height: 100%;
+    transition: 0.3s;
+}
+
+.info-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 30px #a500ff;
+}
+
+.icon {
+    font-size: 50px;
+    margin-bottom: 15px;
+}
+
+.info-card h3 {
+    color: #ffd700;
+}
+
+
+.wheel-section {
+    background:
+        radial-gradient(circle, #3b0764, #10001c);
+}
+
+.wheel-area {
+    text-align: center;
+    position: relative;
+}
+
+.spin-wheel {
+    width: 430px;
+    height: 430px;
+    margin: auto;
+
+    border-radius: 50%;
+
+    background: conic-gradient(
+        #ff1493 0deg 60deg,
+        #7b00ff 60deg 120deg,
+        #00aaff 120deg 180deg,
+        #39b54a 180deg 240deg,
+        #ff9800 240deg 300deg,
+        #ff1744 300deg 360deg
+    );
+
+    border: 12px solid gold;
+
+    box-shadow:
+        0 0 20px gold,
+        0 0 50px #ff1493;
+
+    position: relative;
+
+    transition: transform 5s cubic-bezier(0.1, 0.7, 0.1, 1);
+}
+
+.pointer {
+    color: red;
+    font-size: 50px;
+    position: relative;
+    z-index: 10;
+    margin-bottom: -25px;
+}
+
+.wheel-text {
+    position: absolute;
+    font-size: 45px;
+}
+
+.text1 {
+    top: 45px;
+    left: 185px;
+}
+
+.text2 {
+    top: 115px;
+    right: 55px;
+}
+
+.text3 {
+    bottom: 115px;
+    right: 55px;
+}
+
+.text4 {
+    bottom: 45px;
+    left: 185px;
+}
+
+.text5 {
+    bottom: 115px;
+    left: 55px;
+}
+
+.text6 {
+    top: 115px;
+    left: 55px;
+}
+
+.spin-button {
+    margin-top: 40px;
+    padding: 15px 45px;
+    border: none;
+    border-radius: 40px;
+    background: #ff1493;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    box-shadow: 0 0 25px #ff1493;
+}
+
+.spin-button:hover {
+    background: #ff4fb3;
+}
+
+#result {
+    margin: 30px auto;
+    padding: 20px;
+    max-width: 500px;
+    border-radius: 15px;
+    background: white;
+    color: #26003d;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+
+.game-card {
+    text-align: center;
+    background: linear-gradient(145deg, #250044, #10001e);
+    border: 1px solid #ff1493;
+    border-radius: 20px;
+    padding: 35px;
+    margin-bottom: 20px;
+    transition: 0.3s;
+}
+
+.game-card:hover {
+    transform: scale(1.04);
+    box-shadow: 0 0 30px #ff1493;
+}
+
+.game-icon {
+    font-size: 70px;
+}
+
+.game-card h3 {
+    color: gold;
+}
+
+.game-button {
+    border: none;
+    border-radius: 25px;
+    padding: 10px 25px;
+    background: #ff1493;
+    color: white;
+    text-decoration: none;
+}
+
+
+.prize-card {
+    background: #fff0f7;
+    color: #26003d;
+    border-radius: 15px;
+    text-align: center;
+    padding: 25px 10px;
+    margin-bottom: 20px;
+    transition: 0.3s;
+}
+
+.prize-card div {
+    font-size: 45px;
+}
+
+.prize-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 25px gold;
+}
+
+.prize-card h4 {
+    margin-top: 10px;
+}
+
+
+.deal-section {
+    padding: 80px 0;
+    background: linear-gradient(90deg, #300050, #10001d);
+}
+
+.deal-box {
+    text-align: center;
+    border: 2px solid gold;
+    border-radius: 25px;
+    padding: 50px;
+    box-shadow: 0 0 30px gold;
+}
+
+.deal-box h2 {
+    color: gold;
+}
+
+.deal-box button {
+    border: none;
+    border-radius: 30px;
+    padding: 15px 30px;
+    background: #ff1493;
+    color: white;
+    font-size: 18px;
+}
+
+#dealResult {
+    margin-top: 25px;
+    color: #39ff14;
+}
+
+
+footer {
+    text-align: center;
+    padding: 40px;
+    background: #050009;
+    border-top: 1px solid #8a2be2;
+}
+
+footer h4 {
+    color: gold;
+}
+
+
+.light-mode {
+    background: #f5f0ff;
+    color: #220033;
+}
+
+.light-mode .section {
+    background: #f5f0ff;
+}
+
+.light-mode .info-card,
+.light-mode .game-card {
+    background: white;
+}
+
+
+@media (max-width: 768px) {
+
+    .hero h1 {
+        font-size: 50px;
+    }
+
+    .hero h2 {
+        font-size: 30px;
+    }
+
+    .big-wheel,
+    .spin-wheel {
+        width: 300px;
+        height: 300px;
+    }
+
+    .wheel-text {
+        font-size: 30px;
+    }
+
+    .text1 {
+        top: 35px;
+        left: 130px;
+    }
+
+    .text2 {
+        top: 80px;
+        right: 35px;
+    }
+
+    .text3 {
+        bottom: 80px;
+        right: 35px;
+    }
+
+    .text4 {
+        bottom: 35px;
+        left: 130px;
+    }
+
+    .text5 {
+        bottom: 80px;
+        left: 35px;
+    }
+
+    .text6 {
+        top: 80px;
+        left: 35px;
+    }
+
+    .section-title {
+        font-size: 35px;
+    }
+
+}

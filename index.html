@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Lucky Carnival</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div id="intro">
+
+    <div class="laser"></div>
+
+    <div class="star">
+        ★
+    </div>
+
+    <div class="particles"></div>
+
+</div>
+
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+
+    <div class="container">
+
+        <a class="navbar-brand" href="#">
+            🎪 Lucky Carnival
+        </a>
+
+        <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#menu">
+
+            <span class="navbar-toggler-icon"></span>
+
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#home">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#wheel">Spin Wheel</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#games">Mini Games</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#prizes">Prizes</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#how">How to Play</a>
+                </li>
+
+            </ul>
+
+            <button class="theme-button" onclick="changeTheme()">
+                🌙
+            </button>
+
+        </div>
+
+    </div>
+
+</nav>
+<section id="home" class="hero">
+
+    <div class="container">
+
+        <div class="row align-items-center">
+
+            <div class="col-lg-6">
+
+                <div class="hero-text">
+
+                    <p class="small-title">
+                        ✨ WELCOME TO THE CARNIVAL ✨
+                    </p>
+
+                    <h1>
+                        Lucky Carnival
+                    </h1>
+
+                    <h2>
+                        Spin. Win. Enjoy!
+                    </h2>
+
+                    <p>
+                        Enter a world of fun, surprises and exciting prizes.
+                        Spin the wheel and discover your lucky reward!
+                    </p>
+
+                    <a href="#wheel" class="main-button">
+                        🎡 SPIN THE WHEEL
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-lg-6">
+
+                <div class="hero-wheel">
+
+                    <div class="big-wheel">
+
+                        <div class="wheel-center">
+                            ⭐
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section id="how" class="section">
+
+    <div class="container">
+
+        <h2 class="section-title">
+            ⭐ How To Play ⭐
+        </h2>
+
+        <div class="row">
+
+            <div class="col-md-4">
+
+                <div class="info-card">
+
+                    <div class="icon">
+                        👆
+                    </div>
+
+                    <h3>1. Click Spin</h3>
+
+                    <p>
+                        Press the spin button and start your lucky journey.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-md-4">
+
+                <div class="info-card">
+
+                    <div class="icon">
+                        🎡
+                    </div>
+
+                    <h3>2. Wheel Spins</h3>
+
+                    <p>
+                        Watch the colorful wheel spin and choose your prize.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-md-4">
+
+                <div class="info-card">
+
+                    <div class="icon">
+                        🎁
+                    </div>
+
+                    <h3>3. Win Your Prize</h3>
+
+                    <p>
+                        The wheel stops and reveals your lucky reward.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section id="wheel" class="section wheel-section">
+
+    <div class="container">
+
+        <h2 class="section-title">
+            🎡 Lucky Spin Wheel
+        </h2>
+
+
+        <div class="wheel-area">
+
+            <div class="pointer">
+                ▼
+            </div>
+
+            <div id="spinWheel" class="spin-wheel">
+
+                <div class="wheel-text text1">
+                    🎁
+                </div>
+
+                <div class="wheel-text text2">
+                    🍫
+                </div>
+
+                <div class="wheel-text text3">
+                    🌹
+                </div>
+
+                <div class="wheel-text text4">
+                    💎
+                </div>
+
+                <div class="wheel-text text5">
+                    🎟️
+                </div>
+
+                <div class="wheel-text text6">
+                    😄
+                </div>
+
+                <div class="wheel-center">
+                    ⭐
+                </div>
+
+            </div>
+
+
+            <button class="spin-button" onclick="spinWheel()">
+                🎡 SPIN NOW 🎡
+            </button>
+
+
+            <div id="result">
+                Your prize will appear here!
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section id="games" class="section">
+
+    <div class="container">
+
+        <h2 class="section-title">
+            🎮 Mini Games
+        </h2>
+
+
+        <div class="row">
+
+            <div class="col-md-4">
+
+                <div class="game-card">
+
+                    <div class="game-icon">
+                        🎡
+                    </div>
+
+                    <h3>Lucky Wheel</h3>
+
+                    <p>
+                        Spin the wheel and win exciting prizes.
+                    </p>
+
+                    <a href="#wheel" class="game-button">
+                        Play Now
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-md-4">
+
+                <div class="game-card">
+
+                    <div class="game-icon">
+                        🎴
+                    </div>
+
+                    <h3>Memory Match</h3>
+
+                    <p>
+                        Find matching cards and test your memory.
+                    </p>
+
+                    <button class="game-button" onclick="memoryGame()">
+                        Play Now
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-md-4">
+
+                <div class="game-card">
+
+                    <div class="game-icon">
+                        🎯
+                    </div>
+
+                    <h3>Lucky Number</h3>
+
+                    <p>
+                        Guess today's lucky number.
+                    </p>
+
+                    <button class="game-button" onclick="luckyNumber()">
+                        Play Now
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section id="prizes" class="section">
+
+    <div class="container">
+
+        <h2 class="section-title">
+            🎁 Wonderful Prizes
+        </h2>
+
+
+        <div class="row">
+
+            <div class="col-md-4 col-lg-2">
+
+                <div class="prize-card">
+                    <div>🎁</div>
+                    <h4>Free Gift</h4>
+                </div>
+
+            </div>
+
+
+            <div class="col-md-4 col-lg-2">
+
+                <div class="prize-card">
+                    <div>🍫</div>
+                    <h4>Chocolate</h4>
+                </div>
+
+            </div>
+
+
+            <div class="col-md-4 col-lg-2">
+
+                <div class="prize-card">
+                    <div>🌹</div>
+                    <h4>Rose Bouquet</h4>
+                </div>
+
+            </div>
+
+
+            <div class="col-md-4 col-lg-2">
+
+                <div class="prize-card">
+                    <div>🎟️</div>
+                    <h4>10% Discount</h4>
+                </div>
+
+            </div>
+
+
+            <div class="col-md-4 col-lg-2">
+
+                <div class="prize-card">
+                    <div>💎</div>
+                    <h4>Special Prize</h4>
+                </div>
+
+            </div>
+
+
+            <div class="col-md-4 col-lg-2">
+
+                <div class="prize-card">
+                    <div>😄</div>
+                    <h4>Try Again</h4>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="deal-section">
+
+    <div class="container">
+
+        <div class="deal-box">
+
+            <h2>
+                🎉 Special Carnival Deal 🎉
+            </h2>
+
+            <p>
+                Spin today and get a chance to win a surprise discount!
+            </p>
+
+            <button onclick="specialDeal()">
+                🎁 Reveal My Deal
+            </button>
+
+            <h3 id="dealResult"></h3>
+
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+
+    <div class="container">
+
+        <h4>
+            💖 Lucky Carnival
+        </h4>
+
+        <p>
+            Make every spin a happy moment!
+        </p>
+
+        <p>
+            🎪 ✨ 🎁 🎡 🎉
+        </p>
+
+    </div>
+
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
